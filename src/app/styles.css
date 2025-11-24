@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-gray-50 text-gray-900 font-sans; }
+main { @apply shadow-sm bg-white rounded-md border border-gray-200; }
+button { @apply transition-colors; }
+button:focus { @apply outline-none ring-2 ring-offset-2 ring-blue-500; }

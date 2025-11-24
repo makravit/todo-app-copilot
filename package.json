@@ -1,0 +1,47 @@
+{
+  "name": "todo-app-copilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest --run",
+    "test:watch": "vitest",
+    "coverage": "vitest --coverage",
+    "cy:open": "cypress open",
+    "cy:run": "cypress run"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  },
+  "devDependencies": {
+    "@radix-ui/react-dialog": "^1.0.5",
+    "@radix-ui/react-slot": "^1.0.2",
+    "@radix-ui/react-toast": "^1.1.5",
+    "@radix-ui/react-tooltip": "^1.0.7",
+    "@testing-library/cypress": "^10.0.0",
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^14.0.0",
+    "@testing-library/user-event": "^14.5.2",
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^5.1.1",
+    "@vitest/coverage-v8": "^4.0.13",
+    "autoprefixer": "^10.4.16",
+    "class-variance-authority": "^0.7.0",
+    "cypress": "^13.6.0",
+    "date-fns": "^3.6.0",
+    "jsdom": "^22.1.0",
+    "lucide-react": "^0.378.0",
+    "postcss": "^8.4.31",
+    "react-day-picker": "^9.0.8",
+    "tailwindcss": "^3.3.5",
+    "typescript": "^5.3.3",
+    "uuid": "^9.0.1",
+    "vite": "^6.4.1",
+    "vitest": "^4.0.13"
+  }
+}
